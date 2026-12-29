@@ -1,0 +1,18 @@
+# Secrets & local env
+.env
+*.pem
+*.key
+
+# Runtime data & logs
+prometheus_data/
+grafana_data/
+*.log
+
+# Build & IDE
+target/
+build/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
